@@ -1,0 +1,10 @@
+node_modules
+src
+scripts
+tests
+*.test.ts
+*.test.mjs
+tsconfig.json
+.gitignore
+.git
+.DS_Store

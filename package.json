@@ -1,14 +1,43 @@
 {
   "name": "receipt-vision-mcp",
   "version": "0.1.0",
+  "description": "Stateless stdio MCP server for extracting structured data from receipts, invoices, and contracts using Anthropic vision.",
   "type": "module",
   "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "files": [
+    "dist",
+    "server.json",
+    "mcpize.yaml",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js",
     "test": "vitest",
     "typecheck": "tsc --noEmit"
   },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "receipt",
+    "invoice",
+    "contract",
+    "extraction",
+    "vision",
+    "anthropic"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omniologynow-rgb/receipt-vision-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "omniologynow-rgb",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.95.2",
     "@modelcontextprotocol/sdk": "^1.29.0",
