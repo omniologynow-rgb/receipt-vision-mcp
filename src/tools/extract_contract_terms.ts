@@ -13,7 +13,8 @@ export const extractContractTermsTool = (extractor: AnthropicExtractor) => ({
     return extractor.extract(
       buffer,
       mimeType,
-      'The parties involved, the term duration, key obligations, and termination clauses.',
+      'extract_contract_terms',
+      'Extract key contract terms from a contract document. Identify the parties involved, term duration, key obligations for each party, and termination clauses.',
       ContractSchema
     );
   },

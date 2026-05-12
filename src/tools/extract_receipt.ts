@@ -13,7 +13,8 @@ export const extractReceiptTool = (extractor: AnthropicExtractor) => ({
     return extractor.extract(
       buffer,
       mimeType,
-      'Merchant name, total amount, transaction date, and line items.',
+      'extract_receipt',
+      'Extract structured data from a receipt image. The receipt contains a merchant name, total amount, transaction date, and line items.',
       ReceiptSchema
     );
   },

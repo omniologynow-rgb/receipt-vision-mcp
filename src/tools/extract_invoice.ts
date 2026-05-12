@@ -13,7 +13,8 @@ export const extractInvoiceTool = (extractor: AnthropicExtractor) => ({
     return extractor.extract(
       buffer,
       mimeType,
-      'Invoice number, issuer name, recipient name, line items, and totals.',
+      'extract_invoice',
+      'Extract structured data from an invoice image. The invoice contains an invoice number, issuer name, recipient name, line items, and totals (subtotal, tax, total).',
       InvoiceSchema
     );
   },
