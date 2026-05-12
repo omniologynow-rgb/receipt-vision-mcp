@@ -1,0 +1,1 @@
+- Consider skipping Zod re-parse on cache hit — entries are validated on write and keyed by schema_version.

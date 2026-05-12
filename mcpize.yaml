@@ -1,0 +1,10 @@
+runtime: node
+requirements: package.json
+mcpPath: /mcp
+env:
+  - MCPIZE_STDIO=
+  - PORT=8080
+  - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+startCommand:
+  type: http
+  command: node dist/server.js
